@@ -51,7 +51,7 @@ const FlashSale = () => {
 
                 <div className="product-details mt-2">
                   <p className="mb-2">{item.title}</p>
-                  <p>${item.price}</p>
+                  <p>₹{item.price}</p>
                 </div>
               </div>
             </div>

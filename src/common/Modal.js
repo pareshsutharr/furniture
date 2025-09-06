@@ -66,8 +66,8 @@ const Modal = ({ isModalOpen, handleClose, data }) => {
 
               <div className="modal-info ml-6">
                 <p className="mb-2 font-bold">{data.short_description}</p>
-                <p className="text-red-600 text-xl">${data.price}</p>
-                <p className="my-2">${data.description}</p>
+                <p className="text-red-600 text-xl">₹{data.price}</p>
+                <p className="my-2">₹{data.description}</p>
 
                 <div className="flex items-center mb-2">
                   <p className="font-semibold mr-2 ">Shades: </p>

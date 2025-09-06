@@ -87,8 +87,8 @@ const Shop = () => {
                   />
 
                   <div className="flex justify-between">
-                    <span>Min Price:${filters.priceRange[0]}</span>
-                    <span>Max Price:${filters.priceRange[1]}</span>
+                    <span>Min Price:₹{filters.priceRange[0]}</span>
+                    <span>Max Price:₹{filters.priceRange[1]}</span>
                   </div>
                 </div>
               </div>
@@ -163,7 +163,7 @@ const Shop = () => {
 
                     <div className="product-details mt-2">
                       <p className="mb-2">{item.title}</p>
-                      <p>${item.price}</p>
+                      <p>₹{item.price}</p>
                     </div>
                   </div>
                 </div>

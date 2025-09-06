@@ -70,7 +70,7 @@ const Sidebar = ({ isSidebarOpen, closeSidebar }) => {
 
               <div className="flex p-6 items-center bg-black w-full text-white font-bold">
                 <h2>
-                  Sub Total : <span>${totalAmount}</span>
+                  Sub Total : <span>₹{totalAmount}</span>
                 </h2>
                 <div className="ml-4 bg-rose-100 rounded-sm py-3 px-6 text-black">
                   <Link to="/cart">View Cart</Link>

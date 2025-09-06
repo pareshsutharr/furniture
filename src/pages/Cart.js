@@ -78,7 +78,7 @@ const Cart = () => {
                             <p className="font-semibold">{item.title}</p>
                           </div>
                         </td>
-                        <td className="text-center px-4 py-2">${item.price}</td>
+                        <td className="text-center px-4 py-2">₹{item.price}</td>
                         <td className="text-center px-4 py-2">
                           <div className="flex mr-3">
                             <button
@@ -103,7 +103,7 @@ const Cart = () => {
                           </div>
                         </td>
                         <td className="text-center px-4 py-2">
-                          ${item.price * item.quantity}
+                          ₹{item.price * item.quantity}
                         </td>
                       </tr>
                     ))}
@@ -114,15 +114,15 @@ const Cart = () => {
               <div className="p-6 w-2/5 rounded-2xl shadow-2xl bg-white font-bold mt-4">
                 <h1 className="mb-4 text-center text-3xl">Cart Total</h1>
                 <h2 className="flex justify-between mt-3">
-                  Sub Total : <span>${totalAmount}</span>
+                  Sub Total : <span>₹{totalAmount}</span>
                 </h2>
 
                 <div className="flex justify-between mt-3">
-                  Shipping Charge : <span>${10}</span>
+                  Shipping Charge : <span>₹{10}</span>
                 </div>
 
                 <div className="flex justify-between mt-3">
-                  Grand Total : <span>$ {totalAmount + 10}</span>
+                  Grand Total : <span>₹ {totalAmount + 10}</span>
                 </div>
 
                 <div className="whitespace-nowrap flex items-center justify-between mt-4">
